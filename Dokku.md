@@ -14,4 +14,5 @@
 
 You can see more info here: https://github.com/meteor/meteor/issues/1116
 
+Note: Since dokku is using [herokuish](https://github.com/gliderlabs/herokuish), most likely you will be able to use instructions above with other PaaSs that uses herokuish too. 
  
