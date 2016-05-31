@@ -7,7 +7,9 @@
     - Set `ROOT_URL` variable: `dokku config:set my-app ROOT_URL=http://my-app.dokkuhost.com`
     - You are good to push. `git push dokku`
   3. Configure settings.  Meteor can load settings in two ways.  Please update this wiki!   
-    - For production configure another variable `METEOR_SETTINGS`: `dokku config:set my-app METEOR_SETTINGS=$(cat whatever.json)`
+    - For production configure another variable `METEOR_SETTINGS`:
+
+          `dokku config:set my-app METEOR_SETTINGS=$(cat whatever.json)`
     - For development use  `--settings somefile.json` argument. 
 
 You can see more info here: https://github.com/meteor/meteor/issues/1116
